@@ -1,0 +1,16 @@
+# Protect sensitive files
+<FilesMatch "^(config|database|composer\.(json|lock)|\.env)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Enable error reporting in development (disable in production)
+# php_flag display_errors On
+# php_value error_reporting E_ALL
+
+# Set default charset
+AddDefaultCharset UTF-8
+
+# Prevent directory listing
+Options -Indexes
+
